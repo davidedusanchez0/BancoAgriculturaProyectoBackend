@@ -1,0 +1,62 @@
+# =========================
+#  BACKEND (Maven/Spring Boot)
+# =========================
+BancoAgriculturaProyectoBackend/target/
+BancoAgriculturaProyectoBackend/.mvn/wrapper/maven-wrapper.jar
+BancoAgriculturaProyectoBackend/*.log
+BancoAgriculturaProyectoBackend/logs/
+BancoAgriculturaProyectoBackend/.apt_generated
+BancoAgriculturaProyectoBackend/.classpath
+BancoAgriculturaProyectoBackend/.factorypath
+BancoAgriculturaProyectoBackend/.project
+BancoAgriculturaProyectoBackend/.settings
+BancoAgriculturaProyectoBackend/.springBeans
+BancoAgriculturaProyectoBackend/.sts4-cache
+
+# =========================
+#  FRONTEND (Angular/Node)
+# =========================
+BancoAgriculturaProyectoFrontend/node_modules/
+BancoAgriculturaProyectoFrontend/dist/
+BancoAgriculturaProyectoFrontend/.angular/
+BancoAgriculturaProyectoFrontend/.sass-cache/
+BancoAgriculturaProyectoFrontend/connect.lock
+BancoAgriculturaProyectoFrontend/coverage/
+BancoAgriculturaProyectoFrontend/libpeerconnection.log
+BancoAgriculturaProyectoFrontend/npm-debug.log
+BancoAgriculturaProyectoFrontend/testem.log
+BancoAgriculturaProyectoFrontend/typings/
+BancoAgriculturaProyectoFrontend/.e2e/
+BancoAgriculturaProyectoFrontend/.idea/
+BancoAgriculturaProyectoFrontend/*.iml
+BancoAgriculturaProyectoFrontend/.vscode/
+
+# =========================
+#  ARCHIVOS SENSIBLES / CONFIGURACIONES LOCALES
+# =========================
+*.env
+*.log
+*.bak
+*.tmp
+application-local.properties
+application-*.yml
+
+# =========================
+#  SISTEMAS OPERATIVOS
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+#  IDE
+# =========================
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+
